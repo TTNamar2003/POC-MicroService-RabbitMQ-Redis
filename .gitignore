@@ -1,0 +1,30 @@
+# Dependencies
+**/node_modules/
+
+# Build and runtime artifacts
+**/.next/
+**/dist/
+**/build/
+**/.turbo/
+**/.cache/
+**/coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Lock files (ignored as requested)
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

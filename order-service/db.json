@@ -1,0 +1,466 @@
+{
+  "MOCK_STOCK": {
+    "PROD1": 100,
+    "PROD2": 0
+  },
+  "214b0ffb-2c5f-4cc1-8fc1-e85bf294687b": {
+    "orderId": "214b0ffb-2c5f-4cc1-8fc1-e85bf294687b",
+    "productId": "PROD1",
+    "quantity": 2,
+    "status": "STOCK_CONFIRMED",
+    "createdAt": "2026-03-21T14:21:51.008Z",
+    "updatedAt": "2026-03-21T14:21:52.045Z"
+  },
+  "02d40874-59c5-4e10-b79c-e42dedf2ecf8": {
+    "orderId": "02d40874-59c5-4e10-b79c-e42dedf2ecf8",
+    "productId": "PROD2",
+    "quantity": 3,
+    "status": "CANCELLED_OUT_OF_STOCK",
+    "createdAt": "2026-03-21T14:24:22.638Z",
+    "updatedAt": "2026-03-21T14:24:23.669Z"
+  },
+  "17c660de-b88a-4478-9781-ad7ab33974b2": {
+    "orderId": "17c660de-b88a-4478-9781-ad7ab33974b2",
+    "productId": "PROD1",
+    "quantity": 3,
+    "status": "STOCK_CONFIRMED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T15:06:25.624Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T15:07:05.652Z"
+      }
+    ],
+    "createdAt": "2026-03-21T15:06:25.624Z",
+    "updatedAt": "2026-03-21T15:07:05.652Z"
+  },
+  "b1fa12a4-2ffe-4577-8b2b-ed1868e38536": {
+    "orderId": "b1fa12a4-2ffe-4577-8b2b-ed1868e38536",
+    "productId": "PROD1",
+    "quantity": 5,
+    "status": "CANCELLED_PAYMENT_FAILED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T15:25:23.929Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T15:26:03.953Z"
+      },
+      {
+        "status": "CANCELLED_PAYMENT_FAILED",
+        "timestamp": "2026-03-21T15:26:43.972Z"
+      }
+    ],
+    "createdAt": "2026-03-21T15:25:23.929Z",
+    "updatedAt": "2026-03-21T15:26:43.972Z"
+  },
+  "52e26227-a256-4f50-9be5-8dc49b45191c": {
+    "orderId": "52e26227-a256-4f50-9be5-8dc49b45191c",
+    "productId": "PROD1",
+    "quantity": 6,
+    "status": "CANCELLED_PAYMENT_FAILED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T15:27:15.424Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T15:27:55.446Z"
+      },
+      {
+        "status": "CANCELLED_PAYMENT_FAILED",
+        "timestamp": "2026-03-21T15:28:35.469Z"
+      }
+    ],
+    "createdAt": "2026-03-21T15:27:15.424Z",
+    "updatedAt": "2026-03-21T15:28:35.469Z"
+  },
+  "3d96744a-fdcd-4aab-b88f-74a7a85155b4": {
+    "orderId": "3d96744a-fdcd-4aab-b88f-74a7a85155b4",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T15:29:46.062Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T15:30:26.088Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T15:31:06.099Z"
+      }
+    ],
+    "createdAt": "2026-03-21T15:29:46.062Z",
+    "updatedAt": "2026-03-21T15:31:06.098Z"
+  },
+  "02706b56-309b-4ee1-8abf-683e2c114473": {
+    "orderId": "02706b56-309b-4ee1-8abf-683e2c114473",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T16:15:22.276Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T16:16:02.323Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T16:16:42.333Z"
+      }
+    ],
+    "createdAt": "2026-03-21T16:15:22.276Z",
+    "updatedAt": "2026-03-21T16:16:42.333Z"
+  },
+  "3d57dcaf-d35c-4171-8027-9586964222c9": {
+    "orderId": "3d57dcaf-d35c-4171-8027-9586964222c9",
+    "productId": "prod-123",
+    "quantity": 1,
+    "status": "PENDING",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T16:50:59.989Z"
+      }
+    ],
+    "createdAt": "2026-03-21T16:50:59.989Z",
+    "updatedAt": "2026-03-21T16:50:59.989Z"
+  },
+  "e8f719f2-8401-449e-a116-0f08aab239f7": {
+    "orderId": "e8f719f2-8401-449e-a116-0f08aab239f7",
+    "productId": "PROD1",
+    "quantity": 4,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:02:44.494Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T17:03:24.535Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T17:04:04.552Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:02:44.494Z",
+    "updatedAt": "2026-03-21T17:04:04.552Z"
+  },
+  "294019b3-b73f-4bb8-a494-276c247a3799": {
+    "orderId": "294019b3-b73f-4bb8-a494-276c247a3799",
+    "productId": "PROD1",
+    "quantity": 10,
+    "status": "PENDING",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:17:34.668Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:17:34.668Z",
+    "updatedAt": "2026-03-21T17:17:34.668Z"
+  },
+  "34612dcd-8df2-472b-8829-5af559cc7fa9": {
+    "orderId": "34612dcd-8df2-472b-8829-5af559cc7fa9",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "PENDING",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:18:23.960Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:18:23.960Z",
+    "updatedAt": "2026-03-21T17:18:23.960Z"
+  },
+  "7a81bff4-16da-4c23-97ed-11291328a98e": {
+    "orderId": "7a81bff4-16da-4c23-97ed-11291328a98e",
+    "productId": "prod-123",
+    "quantity": 1,
+    "status": "PENDING",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:21:15.795Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:21:15.795Z",
+    "updatedAt": "2026-03-21T17:21:15.795Z"
+  },
+  "a83ba161-3df3-477a-80b0-008472373594": {
+    "orderId": "a83ba161-3df3-477a-80b0-008472373594",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "PENDING",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:23:33.360Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:23:33.360Z",
+    "updatedAt": "2026-03-21T17:23:33.360Z"
+  },
+  "51faec8a-20e5-474e-89a9-e3c886d2cee4": {
+    "orderId": "51faec8a-20e5-474e-89a9-e3c886d2cee4",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T17:34:37.452Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T17:35:17.497Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T17:35:57.534Z"
+      }
+    ],
+    "createdAt": "2026-03-21T17:34:37.452Z",
+    "updatedAt": "2026-03-21T17:35:57.534Z"
+  },
+  "94bcb345-1571-442d-8051-cc30102def42": {
+    "orderId": "94bcb345-1571-442d-8051-cc30102def42",
+    "productId": "PROD1",
+    "quantity": 6,
+    "status": "CANCELLED_BY_USER",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T18:08:12.873Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T18:08:52.898Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T18:09:32.912Z"
+      },
+      {
+        "status": "CANCELLED_BY_USER",
+        "timestamp": "2026-03-21T18:09:56.634Z"
+      }
+    ],
+    "createdAt": "2026-03-21T18:08:12.873Z",
+    "updatedAt": "2026-03-21T18:09:56.633Z"
+  },
+  "df57f502-2b2e-4663-a1a7-b7587625aa3b": {
+    "orderId": "df57f502-2b2e-4663-a1a7-b7587625aa3b",
+    "productId": "PROD1",
+    "quantity": 6,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T18:10:39.700Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T18:11:19.722Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T18:11:59.735Z"
+      }
+    ],
+    "createdAt": "2026-03-21T18:10:39.700Z",
+    "updatedAt": "2026-03-21T18:11:59.735Z"
+  },
+  "53ee6029-53d8-4e39-8bb3-1e9a06e07355": {
+    "orderId": "53ee6029-53d8-4e39-8bb3-1e9a06e07355",
+    "productId": "PROD1",
+    "quantity": 8,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-21T18:27:00.778Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-21T18:27:40.814Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-21T18:28:20.842Z"
+      }
+    ],
+    "createdAt": "2026-03-21T18:27:00.778Z",
+    "updatedAt": "2026-03-21T18:28:20.842Z"
+  },
+  "3d3a9a36-ff6d-48bf-a448-af45826ffeed": {
+    "orderId": "3d3a9a36-ff6d-48bf-a448-af45826ffeed",
+    "productId": "PROD1",
+    "quantity": 5,
+    "status": "CANCELLED_PAYMENT_FAILED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-22T18:13:37.533Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-22T18:14:17.564Z"
+      },
+      {
+        "status": "CANCELLED_PAYMENT_FAILED",
+        "timestamp": "2026-03-22T18:14:57.582Z"
+      }
+    ],
+    "createdAt": "2026-03-22T18:13:37.533Z",
+    "updatedAt": "2026-03-22T18:14:57.581Z"
+  },
+  "dcb96282-018d-457e-81d0-9bc71b2a7421": {
+    "orderId": "dcb96282-018d-457e-81d0-9bc71b2a7421",
+    "productId": "PROD1",
+    "quantity": 6,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-22T18:57:08.593Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-22T18:57:48.622Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-22T18:58:28.650Z"
+      }
+    ],
+    "createdAt": "2026-03-22T18:57:08.593Z",
+    "updatedAt": "2026-03-22T18:58:28.650Z"
+  },
+  "a77f58e1-349d-4f35-b5e3-68643a77efe6": {
+    "orderId": "a77f58e1-349d-4f35-b5e3-68643a77efe6",
+    "productId": "PROD1",
+    "quantity": 4,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-22T18:58:58.434Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-22T18:59:38.470Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-22T19:00:18.485Z"
+      }
+    ],
+    "createdAt": "2026-03-22T18:58:58.434Z",
+    "updatedAt": "2026-03-22T19:00:18.484Z"
+  },
+  "81caf51b-10e9-4c07-90a3-fe541b4e3952": {
+    "orderId": "81caf51b-10e9-4c07-90a3-fe541b4e3952",
+    "productId": "PROD1",
+    "quantity": 3,
+    "status": "CANCELLED_BY_USER",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-23T19:35:56.495Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-23T19:37:26.566Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-23T19:38:16.585Z"
+      },
+      {
+        "status": "CANCELLED_BY_USER",
+        "timestamp": "2026-03-23T19:38:32.954Z"
+      }
+    ],
+    "createdAt": "2026-03-23T19:35:56.495Z",
+    "updatedAt": "2026-03-23T19:38:32.954Z"
+  },
+  "64d64aba-107f-49e4-9797-3b1ae18b09cc": {
+    "orderId": "64d64aba-107f-49e4-9797-3b1ae18b09cc",
+    "productId": "PROD1",
+    "quantity": 1,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-23T19:39:12.007Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-23T19:40:42.054Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-23T19:41:32.066Z"
+      }
+    ],
+    "createdAt": "2026-03-23T19:39:12.007Z",
+    "updatedAt": "2026-03-23T19:41:32.066Z"
+  },
+  "8be0b8a9-d5fb-4bfa-954a-b266abb0bdc6": {
+    "orderId": "8be0b8a9-d5fb-4bfa-954a-b266abb0bdc6",
+    "productId": "PROD1",
+    "quantity": 5,
+    "status": "COMPLETED",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-23T20:01:18.297Z"
+      },
+      {
+        "status": "STOCK_CONFIRMED",
+        "timestamp": "2026-03-23T20:02:48.348Z"
+      },
+      {
+        "status": "COMPLETED",
+        "timestamp": "2026-03-23T20:03:38.375Z"
+      }
+    ],
+    "createdAt": "2026-03-23T20:01:18.297Z",
+    "updatedAt": "2026-03-23T20:03:38.375Z"
+  },
+  "eb1a1e1c-7729-431e-ac2f-34f70b65382f": {
+    "orderId": "eb1a1e1c-7729-431e-ac2f-34f70b65382f",
+    "productId": "PROD2",
+    "quantity": 1,
+    "status": "CANCELLED_OUT_OF_STOCK",
+    "history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-03-23T20:07:06.625Z"
+      },
+      {
+        "status": "CANCELLED_OUT_OF_STOCK",
+        "timestamp": "2026-03-23T20:07:56.668Z"
+      }
+    ],
+    "createdAt": "2026-03-23T20:07:06.625Z",
+    "updatedAt": "2026-03-23T20:07:56.668Z"
+  }
+}
